@@ -1,0 +1,32 @@
+AI can do what?! 🤯 A gym + meal tracker built around YOUR routine.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “GYM” and I’ll send it to you
+👉 Follow @aicandowhat — this is #11 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I train [3–4] times a week and want one simple app for workouts and meals. Build me a gym and meal tracker based on my routine.
+
+My routine: [e.g. Monday legs: squats, lunges, hip thrusts. Wednesday upper body: …]
+My daily protein goal: [e.g. 100g]
+
+It should:
+- Show today's workout based on my routine
+- Let me log sets, reps and weight for each exercise
+- Show what I lifted last time next to each exercise, and mark a new personal best
+- Let me log meals with protein, and show my total for the day against my goal
+- Show a weekly chart of my workouts and protein
+- Save everything on my device
+
+Design: big tap-friendly buttons I can use between sets, works on my phone, no login. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #fitness #gymgirl

@@ -1,0 +1,30 @@
+AI can do what?! 🤯 A matching icon set for your brand.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “ICONS” and I’ll send it to you
+👉 Follow @aicandowhat — this is #22 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I need a matching set of icons for my [website / app / highlights]. Create them as SVG icons.
+
+Icons I need: [e.g. home, cart, chat, calendar, heart, delivery, payment, profile]
+
+Style rules:
+- 24×24 grid
+- 2px stroke, rounded line ends and corners
+- Outline only, no fill
+- Colour [your colour], easy to change later
+- Every icon should look like it belongs to the same family
+
+Show them in a grid with each icon's name under it, a button to download each SVG, and a Download All button. Let me switch to a dark background to check how they look. If any icon is hard to draw clearly at 24px, suggest a simpler version.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #icons #design

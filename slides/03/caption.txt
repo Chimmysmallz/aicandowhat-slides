@@ -1,0 +1,28 @@
+AI can do what?! 🤯 A creator studio in one tab.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “STUDIO” and I’ll send it to you
+👉 Follow @aicandowhat — this is #3 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I make short videos for Instagram and keep switching between apps. Build me a one-page creator studio with 4 tabs.
+
+1. Teleprompter: paste my script, scroll it at a speed I choose, pause with one tap
+2. Script timer: shows how long my script will take to read at 150 words per minute, and flags if it's over 60 or 90 seconds
+3. Thumbnail text preview: type a headline and see it on a 9:16 and a 1:1 frame, so I can check it fits
+4. Caption formatter: paste a caption, keep my line breaks, count characters against Instagram's 2,200 limit, and move my hashtags to the end
+
+Anything I type should carry across tabs and stay saved on my device.
+
+Design: clean, dark mode, colours [your colours], works on my phone. One file, no login. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #contentcreator #creatortools

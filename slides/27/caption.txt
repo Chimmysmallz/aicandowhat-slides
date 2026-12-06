@@ -1,0 +1,30 @@
+AI can do what?! 🤯 Invoice reminders that write themselves.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “INVOICE” and I’ll send it to you
+👉 Follow @aicandowhat — this is #27 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I hate chasing late payments. Every Monday, check my invoice sheet [sheet name] and draft reminders for anything overdue.
+
+My sheet has: client name, email, invoice number, amount, due date, and paid (yes/no).
+
+For each unpaid invoice past its due date:
+- 7+ days late: a friendly reminder, assuming they forgot
+- 14+ days late: a firmer reminder that asks for a payment date
+- 30+ days late: a final notice that mentions next steps [e.g. pausing work]
+
+Every reminder should include the invoice number, amount in naira (₦), due date and my payment details: [your details].
+
+Rules: save as Gmail drafts, never send. Skip anything marked paid. Give me a summary of who owes what, oldest first.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #invoicing #freelancer

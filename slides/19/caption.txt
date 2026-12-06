@@ -1,0 +1,29 @@
+AI can do what?! 🤯 A live dashboard from your boring report.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “DASH” and I’ll send it to you
+👉 Follow @aicandowhat — this is #19 of 143 things AI can do
+Tip: remove account numbers or private info before uploading files.
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I've attached [our sales report / a data export]. It's hard to read as rows and rows. Build me a dashboard from it.
+
+It should:
+- Show KPI cards at the top for [e.g. total revenue, number of orders, average order value, top product]
+- Show a trend chart by month
+- Show a breakdown by [e.g. location / product / channel] as a bar chart
+- Have a table of the raw data I can sort, search and filter by date and category
+- Update every number and chart when I apply a filter
+
+Use naira (₦). Design: clean and professional, works on a laptop. Before you build, tell me what's in the data and anything that looks wrong (missing values, duplicates). Ask me anything unclear.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #dashboard #data

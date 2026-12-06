@@ -1,0 +1,28 @@
+AI can do what?! 🤯 A “what type are you?” quiz that grows your list.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “LEADS” and I’ll send it to you
+👉 Follow @aicandowhat — this is #16 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I run [your business, e.g. a skincare brand] and want a quiz that grows my email list. Build me a "What kind of [niche] person are you?" quiz.
+
+It should:
+- Have 7 fun multiple-choice questions, one per screen, with a progress bar
+- Lead to 4 result types. Each result has a catchy name, a short description and 3 tips that link to what I offer
+- Ask for first name and email before showing the result, with a note that I'll send them more tips
+- Show the result on a shareable card
+- Save the names, emails and results so I can download them as a CSV
+
+Brand: colours [your colours], tone [fun / calm / bold]. Works on phones. Write the questions and results for me, then ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #leadgeneration #emaillist

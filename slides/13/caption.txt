@@ -1,0 +1,30 @@
+AI can do what?! 🤯 Your spreadsheet as a clean, easy app.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “SHEET” and I’ll send it to you
+👉 Follow @aicandowhat — this is #13 of 143 things AI can do
+Tip: remove account numbers or private info before uploading files.
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I've attached a spreadsheet I use to [e.g. price my services]. It works, but it's hard for anyone else to use.
+
+Step 1: Explain in plain language what the spreadsheet calculates, which cells are inputs and which are results. Point out any formula that looks wrong.
+
+Step 2: After I confirm, build a clean calculator app with the same logic:
+- Inputs on the left with clear labels and example values
+- Results on the right, updating as I type
+- Use naira (₦) and round to whole numbers
+- A Reset button, and a button to copy the results as text
+
+Design: simple, mobile-friendly, colours [your colours]. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #excel #smallbusiness

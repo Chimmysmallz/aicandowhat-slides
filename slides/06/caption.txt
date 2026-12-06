@@ -1,0 +1,30 @@
+AI can do what?! 🤯 A thumbnail maker locked to your brand.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “BRAND” and I’ll send it to you
+👉 Follow @aicandowhat — this is #6 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I make thumbnails for my videos, and they never look consistent. Build me a thumbnail maker that only lets me make graphics in my brand.
+
+My brand: colours [paste your hex codes], font [font name], and my logo (I'll upload it).
+
+It should:
+- Offer 3 layouts: headline only, headline + photo, and a big number + headline
+- Let me type a headline and upload a photo
+- Only allow my brand colours and font, with no other options
+- Put my logo in the bottom-right corner on every design
+- Download as a 1280×720 PNG
+
+Show a live preview as I type. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #branding #smallbusiness

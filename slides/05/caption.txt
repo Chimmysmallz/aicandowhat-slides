@@ -1,0 +1,27 @@
+AI can do what?! 🤯 Your own podcast soundboard.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “SOUND” and I’ll send it to you
+👉 Follow @aicandowhat — this is #5 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I record a podcast and want to play my intro music and sound effects live instead of adding them later. Build me a soundboard web app.
+
+It should:
+- Have 9 large pads. Tapping an empty pad lets me load an audio file from my device and name it
+- Play each pad with number keys 1–9, and let me stop any sound mid-play
+- Have a Record button that captures my mic and the pads together, then lets me download the recording
+- Show a live waveform while I'm recording, plus an episode timer
+
+Design: a 3×3 grid of chunky pads, dark background, colours [your brand colours]. If my browser blocks the mic, tell me how to allow it. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #podcasting #podcast

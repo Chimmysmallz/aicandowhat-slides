@@ -1,0 +1,30 @@
+AI can do what?! 🤯 A Jeopardy game made from your notes.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “QUIZ” and I’ll send it to you
+👉 Follow @aicandowhat — this is #14 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I've attached my notes on [subject]. Turn them into a playable Jeopardy game for [my class / study group / family game night].
+
+It should:
+- Have 5 categories from the main topics in my notes, with 5 questions each
+- Make questions harder as the points go up (100 to 500)
+- Only use facts from my notes
+- When I click a square, show the question, then reveal the answer on a second click
+- Keep scores for 2 teams, with + and – buttons
+- Grey out squares that have been played
+- End with a winner screen
+
+Design: classic blue Jeopardy board, big text that's readable on a projector or TV. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #studytips #studentlife

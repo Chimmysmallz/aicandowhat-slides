@@ -1,0 +1,28 @@
+AI can do what?! 🤯 A teleprompter that times you.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “PROMPTER” and I’ll send it to you
+👉 Follow @aicandowhat — this is #4 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I film short videos for Instagram and keep losing my place when I read my script. Build me a teleprompter web app I can use on my phone or laptop.
+
+It should:
+- Let me paste my script into a box, then tap Start
+- Scroll smoothly, with a speed slider and a pause/resume button
+- Show any word I wrap in **bold** in a bright colour so I remember to stress it
+- Have a mirror mode for teleprompter glass
+- Show an estimated runtime at 150 words per minute, updating as I edit
+
+Design: large readable text, dark background, a big Start button I can tap with my thumb. One file, no login. If anything is unclear, ask me before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #youtubetips #contentcreator

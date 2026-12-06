@@ -1,0 +1,33 @@
+AI can do what?! 🤯 A morning business report — while you sleep.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “BRIEF” and I’ll send it to you
+👉 Follow @aicandowhat — this is #23 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+Every weekday at 7am, give me a morning brief for my business using my Gmail and Google Calendar.
+
+Include:
+- Today's appointments from my calendar, with times and who they're with
+- New payments, orders and cancellations from my inbox since yesterday's brief
+- Emails from VIPs that need a reply. My VIPs are: [names or email addresses]
+- Anything with a deadline today or tomorrow
+
+Format:
+- Fit it on one phone screen
+- Put the most urgent thing first
+- Use short bullets, no long paragraphs
+- End with "Top 3 things to do today"
+
+Rules: only read, don't send or delete anything. If something is unclear, flag it instead of guessing.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #productivity #businessowner

@@ -1,0 +1,30 @@
+AI can do what?! 🤯 A dashboard that shows where your money goes.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “MONEY” and I’ll send it to you
+👉 Follow @aicandowhat — this is #10 of 143 things AI can do
+Tip: remove account numbers or private info before uploading files.
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I've attached 3 months of bank statements as CSV files (I removed my account numbers). Build me a dashboard that shows where my money goes.
+
+It should:
+- Sort every transaction into a category: food, transport, bills, shopping, subscriptions, transfers, savings, income and other
+- Show money in vs money out for each month as a bar chart
+- Show my savings rate for each month as a percentage
+- List my top 5 spending categories with totals
+- List every subscription or repeat payment you can spot
+- Let me click a category to see its transactions and move any that are in the wrong place
+
+Use naira (₦). If you can't tell what a transaction is, put it in "other" and list those for me to check. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #personalfinance #budgeting

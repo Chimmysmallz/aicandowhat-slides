@@ -1,0 +1,33 @@
+AI can do what?! 🤯 Your own app, zero monthly fees.
+
+No code. No experience. Just Claude and the prompt below.
+
+What’s inside:
+→ What you’ll make
+→ 6 easy steps (with what to tap and type)
+→ The prompt, explained
+→ 3 ways to remix it
+
+💾 Save this so you don’t lose the prompt
+💬 Comment “APP” and I’ll send it to you
+👉 Follow @aicandowhat — this is #2 of 143 things AI can do
+
+📋 THE PROMPT (copy it, fill in the [brackets]):
+
+I pay monthly for [app name] but I only use a few of its features. Build me my own simple version so I can stop paying.
+
+The only features I need:
+- [feature 1]
+- [feature 2]
+- [feature 3]
+
+It should:
+- Save everything on my device so it's still there when I come back
+- Let me export my data as a CSV file
+- Work well on my phone, with no login and no sign-up
+
+Design: clean and minimal, colours [your colours], large buttons, one screen per task.
+
+If a feature I listed needs something you can't do (like sending emails or payments), tell me and suggest the closest thing that works. Ask me anything unclear before you build.
+
+#aicandowhat #claudeai #aitools #aitips #nocode #learnai #savemoney #apps
