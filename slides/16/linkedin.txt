@@ -17,7 +17,7 @@ It should:
 - Show the result on a shareable card
 - Save the names, emails and results so I can download them as a CSV
 
-Brand: colours [your colours], tone [fun / calm / bold]. Works on phones. Write the questions and results for me, then ask me anything unclear before you build.” 7 questions, 4 results with tips, email field before results.”
+Brand: colours [your colours], tone [fun / calm / bold]. Works on phones. Write the questions and results for me, then ask me anything unclear before you build.”
 
 4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
 5. Make it yours. Try: “Add a share button for results”
