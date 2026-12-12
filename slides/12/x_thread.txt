@@ -1,6 +1,6 @@
 We save hundreds of notes and never find them again.
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 

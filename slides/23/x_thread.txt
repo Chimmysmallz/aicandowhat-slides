@@ -1,6 +1,6 @@
 What if your business briefed you before you'd finished your coffee?
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 

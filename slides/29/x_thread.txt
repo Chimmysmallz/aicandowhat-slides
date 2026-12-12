@@ -1,6 +1,6 @@
 Most meetings fail at the follow-up, not the meeting.
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 

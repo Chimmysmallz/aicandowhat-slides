@@ -1,6 +1,6 @@
 A great client experience starts in the first hour.
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 

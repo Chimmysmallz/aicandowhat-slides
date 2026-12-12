@@ -1,6 +1,6 @@
 Rereading notes is the least effective way to study.
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 

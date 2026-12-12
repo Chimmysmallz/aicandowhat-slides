@@ -1,6 +1,6 @@
 Inbox overwhelm is a sorting problem, not a willpower problem.
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 

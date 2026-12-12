@@ -1,6 +1,6 @@
 Your calendar is your most valuable asset. Protect it.
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 

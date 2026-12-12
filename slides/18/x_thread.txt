@@ -1,6 +1,6 @@
 Big decisions feel heavy because we hold every factor in our head at once.
 
-I built it with Claude and one prompt. Here’s how 🧵
+Here’s what I built with Claude, and the exact prompt 🧵
 
 ----- next tweet -----
 
