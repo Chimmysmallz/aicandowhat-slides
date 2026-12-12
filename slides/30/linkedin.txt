@@ -1,0 +1,34 @@
+Travel stress is mostly hunting through confirmation emails.
+
+Claude can pull every booking from your inbox into one day-by-day trip timeline.
+
+How to do it with Claude:
+
+1. Open Claude + connect Gmail. Connect Gmail and Google Calendar in Claude’s settings (Connectors).
+2. Book your trip as normal. Flights, hotel, dinners, tours — just make sure the confirmations land in your email.
+3. Paste this, with your trip name:
+
+“I'm going to [place] from [dates]. My bookings are scattered across my email. Put my whole trip on one page.
+
+Please:
+- Search my Gmail for flight, hotel, car and event confirmations for this trip
+- Build a day-by-day timeline with times, addresses and confirmation numbers
+- Show times in local time and note any time difference from Lagos
+- Flag anything that looks off: gaps with no hotel, tight connections, or bookings with the wrong dates
+- List check-in times and baggage rules if they're in the emails
+- Suggest calendar reminders for online check-in (24 hours before each flight) and ask me before adding them
+
+Only use what's in my emails. If something is missing, say so instead of guessing.”
+
+4. Get your timeline. Every booking in order, with times, addresses and reference numbers.
+5. Make it yours. Try: “Add travel time between stops”
+6. Screenshot it for the trip. Keep it on your phone. No more digging through emails at the airport.
+
+Remix ideas:
+→ Plan a wedding weekend
+→ Plan a conference trip
+→ Plan a family visit home
+
+This is #30 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Travel

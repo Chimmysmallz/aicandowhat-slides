@@ -1,0 +1,43 @@
+Mismatched icons make a brand look unfinished.
+
+I built it with Claude and one prompt. Here’s how 🧵
+
+----- next tweet -----
+
+How to make yours:
+1. Open a new chat in Claude
+2. List the icons you need
+3. Send the prompt below
+4. Check the grid it shows you
+5. Ask for one change: "make them all my brand blue"
+6. Use them on your site and highlights
+
+----- next tweet -----
+
+The prompt (fill in the [brackets]):
+
+I need a matching set of icons for my [website / app / highlights]. Create them as SVG icons.
+
+Icons I need: [e.g. home, cart, chat, calendar, heart, delivery, payment, profile]
+
+Style rules:
+- 24×24 grid
+
+----- next tweet -----
+
+- 2px stroke, rounded line ends and corners
+- Outline only, no fill
+- Colour [your colour], easy to change later
+- Every icon should look like it belongs to the same family
+
+----- next tweet -----
+
+Show them in a grid with each icon's name under it, a button to download each SVG, and a Download All button. Let me switch to a dark background to check how they look. If any icon is hard to draw clearly at 24px, suggest a simpler version.
+
+----- next tweet -----
+
+No. 22 of 143 things AI can do.
+
+The full visual walkthrough is on Instagram: @aicandowhat
+
+#ClaudeAI #AI

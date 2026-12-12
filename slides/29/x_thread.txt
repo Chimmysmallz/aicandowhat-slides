@@ -1,0 +1,40 @@
+Most meetings fail at the follow-up, not the meeting.
+
+I built it with Claude and one prompt. Here’s how 🧵
+
+----- next tweet -----
+
+How to make yours:
+1. Open a new chat in Claude
+2. Paste the transcript or your notes
+3. Send the prompt below
+4. Get the recap and action list
+5. Ask for one change: "make the email shorter"
+6. Send the follow-up the same day
+
+----- next tweet -----
+
+The prompt (fill in the [brackets]):
+
+Here's the transcript from my meeting with [who] about [topic]. Turn it into clear next steps.
+
+Please give me:
+1. A 5-line summary of what we decided
+
+----- next tweet -----
+
+2. An action list as a table: task, owner, deadline. If no deadline was said, write "not agreed"
+3. Any open questions we didn't answer
+4. A short follow-up email to [names] that confirms the decisions and actions, in a friendly, professional tone
+
+----- next tweet -----
+
+Rules: only use what's in the transcript. Don't invent decisions or deadlines. If something is unclear (like who's doing a task), flag it instead of guessing.
+
+----- next tweet -----
+
+No. 29 of 143 things AI can do.
+
+The full visual walkthrough is on Instagram: @aicandowhat
+
+#ClaudeAI #AI

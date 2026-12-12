@@ -1,0 +1,35 @@
+Chasing payments is awkward, so we put it off. That costs money.
+
+Claude can check your invoice sheet weekly and draft reminders that get firmer over time.
+
+How to do it with Claude:
+
+1. Open Claude + connect your apps. Connect Gmail and Google Drive in Claude’s settings (Connectors), so it can see your invoice sheet.
+2. Keep invoices in one sheet. Client, amount, due date, paid or not. That’s all Claude needs.
+3. Send this prompt:
+
+“I hate chasing late payments. Every Monday, check my invoice sheet [sheet name] and draft reminders for anything overdue.
+
+My sheet has: client name, email, invoice number, amount, due date, and paid (yes/no).
+
+For each unpaid invoice past its due date:
+- 7+ days late: a friendly reminder, assuming they forgot
+- 14+ days late: a firmer reminder that asks for a payment date
+- 30+ days late: a final notice that mentions next steps [e.g. pausing work]
+
+Every reminder should include the invoice number, amount in naira (₦), due date and my payment details: [your details].
+
+Rules: save as Gmail drafts, never send. Skip anything marked paid. Give me a summary of who owes what, oldest first.”
+
+4. Read the drafts. Each reminder matches how late it is. Still polite, never awkward.
+5. Make it yours. Try: “Add my bank details at the bottom”
+6. Make it every Monday. Ask Claude to run it as a scheduled task. You just approve and send.
+
+Remix ideas:
+→ Rent reminders for your tenants
+→ Fee reminders for your class
+→ Subscription renewals for clients
+
+This is #27 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Freelancing

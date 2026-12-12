@@ -1,0 +1,35 @@
+Rereading notes is the least effective way to study.
+
+AI turned a set of notes into a Jeopardy game. Retrieval practice, but fun.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. Get your notes ready. Study guide, class notes or a training manual — photos of handwritten notes work too.
+3. Tap + to attach your notes, then paste this:
+
+“I've attached my notes on [subject]. Turn them into a playable Jeopardy game for [my class / study group / family game night].
+
+It should:
+- Have 5 categories from the main topics in my notes, with 5 questions each
+- Make questions harder as the points go up (100 to 500)
+- Only use facts from my notes
+- When I click a square, show the question, then reveal the answer on a second click
+- Keep scores for 2 teams, with + and – buttons
+- Grey out squares that have been played
+- End with a winner screen
+
+Design: classic blue Jeopardy board, big text that's readable on a projector or TV. Ask me anything unclear before you build.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Add a timer for each question”
+6. Play it with your study group. Share the link, split into teams and play. You’ll remember more than from rereading.
+
+Remix ideas:
+→ A quiz night for your friends
+→ A training game for new staff
+→ A Bible or Quran study game
+
+This is #14 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Learning

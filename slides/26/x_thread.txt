@@ -1,0 +1,43 @@
+Your calendar is your most valuable asset. Protect it.
+
+I built it with Claude and one prompt. Here’s how 🧵
+
+----- next tweet -----
+
+How to make yours:
+1. Connect Gmail and Calendar in Claude
+2. Write what a good client looks like
+3. Send the prompt below
+4. Check what Claude prepared
+5. Ask for one change: "add my price range to the reply"
+6. Approve and send
+
+----- next tweet -----
+
+The prompt (fill in the [brackets]):
+
+I get a lot of enquiries and waste time on calls with people who aren't a fit. Help me sort them using my Gmail and Google Calendar.
+
+----- next tweet -----
+
+A good fit for me is: [e.g. budget over ₦500,000, project starts within 2 months, needs branding + content]
+
+For each new enquiry in my inbox:
+- If they haven't shared budget, timeline and scope, draft a friendly reply asking for those 3 things
+
+----- next tweet -----
+
+- If they have and they fit, draft a calendar invite for a 30-minute call in my free slots next week, plus a 5-line brief on what they want
+- If they clearly don't fit, draft a polite reply saying it's not a match right now
+
+----- next tweet -----
+
+Rules: save everything as drafts. Don't send emails or invites. Give me a summary table: name, fit / not a fit / need more info, and why.
+
+----- next tweet -----
+
+No. 26 of 143 things AI can do.
+
+The full visual walkthrough is on Instagram: @aicandowhat
+
+#ClaudeAI #AI

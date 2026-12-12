@@ -1,0 +1,43 @@
+Language apps teach you thousands of words you'll never use.
+
+I built it with Claude and one prompt. Here’s how 🧵
+
+----- next tweet -----
+
+How to make yours:
+1. Open a new chat in Claude
+2. Say the language, the trip and your level
+3. Send the prompt below
+4. Watch it build, then open the preview
+5. Ask for one change: "add phrases for ordering food"
+6. Practise 10 minutes a day
+
+----- next tweet -----
+
+The prompt (fill in the [brackets]):
+
+I'm going to [country] for [travel / work] in [time] and I'm a complete beginner in [language]. Build me a flashcard app with only the phrases I'll actually need.
+
+It should:
+
+----- next tweet -----
+
+- Include 50 useful phrases for my trip, grouped into topics like greetings, food, directions, shopping and emergencies
+- Show the phrase in [language], the English meaning and a simple way to pronounce it
+- Let me tap a speaker button to hear it out loud
+
+----- next tweet -----
+
+- Use spaced repetition: phrases I get wrong come back sooner
+- End each session with a 5-question quiz and show my score
+- Remember my progress on this device
+
+Design: one card at a time, big text, works on my phone. Ask me anything unclear before you build.
+
+----- next tweet -----
+
+No. 15 of 143 things AI can do.
+
+The full visual walkthrough is on Instagram: @aicandowhat
+
+#ClaudeAI #AI

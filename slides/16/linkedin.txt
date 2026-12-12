@@ -1,0 +1,33 @@
+Followers are nice. Leads pay the bills.
+
+AI built a 'what type are you?' quiz that collects emails before showing results. A lead magnet in one prompt.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. Pick your 4 result types. Think of 4 kinds of people in your audience. Each becomes a quiz result.
+3. Send this prompt:
+
+“I run [your business, e.g. a skincare brand] and want a quiz that grows my email list. Build me a "What kind of [niche] person are you?" quiz.
+
+It should:
+- Have 7 fun multiple-choice questions, one per screen, with a progress bar
+- Lead to 4 result types. Each result has a catchy name, a short description and 3 tips that link to what I offer
+- Ask for first name and email before showing the result, with a note that I'll send them more tips
+- Show the result on a shareable card
+- Save the names, emails and results so I can download them as a CSV
+
+Brand: colours [your colours], tone [fun / calm / bold]. Works on phones. Write the questions and results for me, then ask me anything unclear before you build.” 7 questions, 4 results with tips, email field before results.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Add a share button for results”
+6. Put the link in your bio. People take the quiz, leave their email, and get their result. Your list grows on autopilot.
+
+Remix ideas:
+→ “Which skincare routine fits you?”
+→ “Are you ready to start a business?”
+→ “What’s your money personality?”
+
+This is #16 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #LeadGeneration

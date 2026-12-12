@@ -1,0 +1,42 @@
+We save hundreds of notes and never find them again.
+
+I built it with Claude and one prompt. Here’s how 🧵
+
+----- next tweet -----
+
+How to make yours:
+1. Create a Project in Claude
+2. Upload your notes, PDFs and docs
+3. Send the prompt below
+4. Ask your question inside the Project
+5. Ask for one change: "turn this into a 1-page plan"
+6. Keep adding files as you go
+
+----- next tweet -----
+
+The prompt (fill in the [brackets]):
+
+This Project has my notes and documents. Use only these files to answer my questions, like a second brain.
+
+My question: What have I written about [topic]?
+
+Please:
+- Give me my key ideas on this topic as a short list of bullets
+
+----- next tweet -----
+
+- After each bullet, name the file it came from and quote the line (under 20 words)
+- Point out any places where my notes disagree with each other
+- End with 3 follow-up questions I could ask next
+
+----- next tweet -----
+
+Rules: don't add facts or opinions from outside my files. If my files don't cover something, say "not in your files" instead of guessing.
+
+----- next tweet -----
+
+No. 12 of 143 things AI can do.
+
+The full visual walkthrough is on Instagram: @aicandowhat
+
+#ClaudeAI #AI

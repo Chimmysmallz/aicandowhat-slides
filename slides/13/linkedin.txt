@@ -1,0 +1,35 @@
+Every business has that one spreadsheet only one person understands.
+
+AI can explain what it does and rebuild it as a clean app anyone can use.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. Find that spreadsheet. The one full of formulas only you understand. Download it as .xlsx or .csv.
+3. Tap + to attach the file, then paste this:
+
+“I've attached a spreadsheet I use to [e.g. price my services]. It works, but it's hard for anyone else to use.
+
+Step 1: Explain in plain language what the spreadsheet calculates, which cells are inputs and which are results. Point out any formula that looks wrong.
+
+Step 2: After I confirm, build a clean calculator app with the same logic:
+- Inputs on the left with clear labels and example values
+- Results on the right, updating as I type
+- Use naira (₦) and round to whole numbers
+- A Reset button, and a button to copy the results as text
+
+Design: simple, mobile-friendly, colours [your colours]. Ask me anything unclear before you build.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Add my logo and colours”
+6. Share it with your team or clients. Send the link. No more “which tab do I edit?”
+
+Remix ideas:
+→ A quote calculator for your services
+→ A grade calculator for students
+→ A savings calculator for a goal
+Tip: remove account numbers or private details before uploading files.
+
+This is #13 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Excel

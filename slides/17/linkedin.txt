@@ -1,0 +1,33 @@
+Nobody remembers the 80-page handbook they skimmed.
+
+Ask AI to quiz you on any long document. You'll remember the parts that matter.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. Find the boring document. Handbook, manual, contract, textbook chapter — anything you need to actually remember.
+3. Tap + to attach the document, then paste this:
+
+“I've attached [a handbook / my lecture notes / a report]. I need to really understand it, so quiz me on it.
+
+Please:
+- Make 10 multiple-choice questions on the most important points, not small details
+- Give each question 4 options, with only one correct answer
+- Ask one question at a time and wait for my answer
+- After I answer, tell me if I'm right, explain why in 1–2 sentences, and say which section of the document it comes from
+- At the end, give my score out of 10 and list the topics I should revise
+
+Only use facts from the document. Start with question 1.”
+
+4. Answer the questions. Claude quizzes you right in the chat and explains every answer — right or wrong.
+5. Make it yours. Try: “Quiz me only on what I got wrong”
+6. Retake until you score 10/10. Come back the next day and ask for a fresh quiz on the same document.
+
+Remix ideas:
+→ Revise for a professional exam
+→ Learn your new job’s policies fast
+→ Understand your tenancy agreement
+
+This is #17 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Learning

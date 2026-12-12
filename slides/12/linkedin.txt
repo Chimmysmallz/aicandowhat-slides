@@ -1,0 +1,34 @@
+We save hundreds of notes and never find them again.
+
+With a Claude Project, your notes become a second brain you can ask questions, and it tells you which file the answer came from.
+
+How to do it with Claude:
+
+1. Open Claude → create a Project. In Claude, go to Projects and create one called “Second Brain”.
+2. Upload your notes. Add your notes, PDFs and saved docs to the Project. Claude reads them all.
+3. In a chat inside the Project, ask:
+
+“This Project has my notes and documents. Use only these files to answer my questions, like a second brain.
+
+My question: What have I written about [topic]?
+
+Please:
+- Give me my key ideas on this topic as a short list of bullets
+- After each bullet, name the file it came from and quote the line (under 20 words)
+- Point out any places where my notes disagree with each other
+- End with 3 follow-up questions I could ask next
+
+Rules: don't add facts or opinions from outside my files. If my files don't cover something, say "not in your files" instead of guessing.”
+
+4. Get answers from YOUR files. Claude answers using what’s in your Project, and tells you which file it came from.
+5. Make it yours. Try: “Turn my notes into a 1-page plan”
+6. Keep adding to it. Every new note goes into the Project. Your second brain gets smarter every week.
+
+Remix ideas:
+→ A brain for your business SOPs
+→ A study brain for exam season
+→ A recipe brain for your family meals
+
+This is #12 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #KnowledgeManagement

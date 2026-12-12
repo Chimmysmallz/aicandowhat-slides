@@ -1,0 +1,35 @@
+Big decisions feel heavy because we hold every factor in our head at once.
+
+AI built me a decision scorecard with live sliders. Change what matters and watch the answer shift.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. List your options + what matters. Write the choices you’re stuck between, and what matters to you most.
+3. Paste this, with your lists in the brackets:
+
+“I'm trying to decide between [option A, option B, option C] and I keep going back and forth. Build me a decision scorecard.
+
+My criteria: [e.g. cost, growth, lifestyle, distance from family]
+
+It should:
+- Let me set how important each criterion is with a slider from 1 to 5
+- Let me score each option from 1 to 10 on each criterion
+- Calculate a weighted total for each option and show the winner, updating live as I move any slider
+- Show the totals as a bar chart
+- Let me add or remove options and criteria
+
+Before you build, ask me 3 questions that might help me think of a criterion I've missed. Design: clean, works on my phone.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Add “gut feeling” as a criterion”
+6. Decide with a clear head. Play with the sliders. If the winner surprises you, that tells you something too.
+
+Remix ideas:
+→ Which job offer to take
+→ Which car or phone to buy
+→ Which school for your kids
+
+This is #18 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #DecisionMaking

@@ -1,0 +1,33 @@
+Inbox overwhelm is a sorting problem, not a willpower problem.
+
+Connect Gmail to Claude and it'll label, sort and surface only what needs you.
+
+How to do it with Claude:
+
+1. Open Claude + connect Gmail. In Claude’s settings, connect Gmail (Connectors). One-time setup.
+2. Pick your labels. Decide what you want sorted. Keep it simple.
+3. Send this prompt:
+
+“My inbox is a mess. Go through the last 7 days of my Gmail and sort it.
+
+Please:
+- Label receipts and payment alerts as "Receipts"
+- Label newsletters and promotions as "Newsletters"
+- Label anything that needs a reply or action from me as "Urgent"
+- Show me the urgent list first: sender, subject, and one line on what they need
+- Then list newsletters I haven't opened in the last month, so I can decide what to unsubscribe from
+
+Rules: only add labels. Don't delete, archive, reply or unsubscribe from anything. If you're not sure where an email goes, leave it and tell me.”
+
+4. Read the urgent list first. Claude labels everything and shows you what actually needs you.
+5. Make it yours. Try: “Draft replies to the urgent ones”
+6. Make it weekly. Ask Claude to run it every Monday morning as a scheduled task.
+
+Remix ideas:
+→ Find every receipt for tax time
+→ Find all brand-deal emails
+→ Find job replies you missed
+
+This is #24 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Email

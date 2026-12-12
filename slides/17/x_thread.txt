@@ -1,0 +1,42 @@
+Nobody remembers the 80-page handbook they skimmed.
+
+I built it with Claude and one prompt. Here’s how 🧵
+
+----- next tweet -----
+
+How to make yours:
+1. Open a new chat in Claude
+2. Attach the long document
+3. Send the prompt below
+4. Answer the questions as they come
+5. Ask for one change: "quiz me only on what I got wrong"
+6. Retake until you score 10/10
+
+----- next tweet -----
+
+The prompt (fill in the [brackets]):
+
+I've attached [a handbook / my lecture notes / a report]. I need to really understand it, so quiz me on it.
+
+Please:
+- Make 10 multiple-choice questions on the most important points, not small details
+
+----- next tweet -----
+
+- Give each question 4 options, with only one correct answer
+- Ask one question at a time and wait for my answer
+- After I answer, tell me if I'm right, explain why in 1–2 sentences, and say which section of the document it comes from
+
+----- next tweet -----
+
+- At the end, give my score out of 10 and list the topics I should revise
+
+Only use facts from the document. Start with question 1.
+
+----- next tweet -----
+
+No. 17 of 143 things AI can do.
+
+The full visual walkthrough is on Instagram: @aicandowhat
+
+#ClaudeAI #AI

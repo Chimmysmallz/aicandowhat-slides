@@ -1,0 +1,33 @@
+Email takes hours a week, mostly writing the same replies.
+
+Claude can learn your voice and draft replies as Gmail drafts. Nothing sends until you do.
+
+How to do it with Claude:
+
+1. Open Claude + connect Gmail. In Claude’s settings, connect Gmail (Connectors). One-time setup.
+2. Pick 10 emails you sent. Choose emails that sound like the real you. Copy them into the chat.
+3. Paste your 10 emails, then this:
+
+“I spend hours replying to client emails. Help me draft replies that sound like me, using my Gmail.
+
+Step 1: Read 20 emails I've sent to clients recently. Describe my writing style in 5 bullets: greeting, sign-off, tone, sentence length and phrases I use often. Wait for me to confirm.
+
+Step 2: Find client emails from this week that I haven't replied to. For each one, draft a reply in my style that answers what they asked.
+
+Rules:
+- Save them as Gmail drafts. Never send anything
+- Don't promise dates, prices or discounts I haven't mentioned before. Put [CHECK] where I need to fill something in
+- Give me a list of the drafts with one line on each”
+
+4. Check your drafts folder. Claude saves replies as drafts. Nothing sends until YOU press send.
+5. Make it yours. Try: “Make it a bit more formal”
+6. Review, tweak, send. Read every draft before sending. You stay in control, it just saves you the typing.
+
+Remix ideas:
+→ Replies to DMs in your voice
+→ Thank-you notes after events
+→ Follow-ups after sales calls
+
+This is #25 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Email

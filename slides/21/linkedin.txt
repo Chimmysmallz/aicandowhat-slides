@@ -1,0 +1,35 @@
+You don't need to code to make generative art.
+
+AI made moving art that reacts to touch, perfect for backgrounds, reels and event screens.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. Pick your vibe. Choose 3 colours and a mood: calm, dreamy, loud, techy.
+3. Send this prompt:
+
+“I want moving backgrounds for my reels and live streams. Build me a full-screen generative art piece.
+
+Look and feel: colours [e.g. pink, lime, deep blue], slow and calming, [flowing lines / soft blobs / particles].
+
+It should:
+- Fill the whole screen and move smoothly without repeating in an obvious loop
+- React when I move my mouse or touch the screen
+- Have a small settings panel I can hide, with sliders for speed, colour and amount
+- Have a button to hide the panel so I can screen-record cleanly
+- Run smoothly on a phone
+
+One file, nothing to install. Ask me anything unclear before you build.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Make it pulse to a beat”
+6. Screen-record it. Use it as a Reel background, a live-stream screen or a phone wallpaper video.
+
+Remix ideas:
+→ An animated logo reveal
+→ A calming breathing visual
+→ A party visual for your event screen
+
+This is #21 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #GenerativeArt

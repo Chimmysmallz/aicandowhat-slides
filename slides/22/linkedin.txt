@@ -1,0 +1,35 @@
+Mismatched icons make a brand look unfinished.
+
+AI generated a full, consistent SVG icon set from a single list.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. List the icons you need. Think website, app, highlights or slides. Write the list.
+3. Send this prompt:
+
+“I need a matching set of icons for my [website / app / highlights]. Create them as SVG icons.
+
+Icons I need: [e.g. home, cart, chat, calendar, heart, delivery, payment, profile]
+
+Style rules:
+- 24×24 grid
+- 2px stroke, rounded line ends and corners
+- Outline only, no fill
+- Colour [your colour], easy to change later
+- Every icon should look like it belongs to the same family
+
+Show them in a grid with each icon's name under it, a button to download each SVG, and a Download All button. Let me switch to a dark background to check how they look. If any icon is hard to draw clearly at 24px, suggest a simpler version.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Make them all my brand blue”
+6. Use them everywhere. Download the SVGs for your website, highlight covers or presentations.
+
+Remix ideas:
+→ Instagram highlight covers
+→ Custom emoji for your community
+→ Icons for your price list
+
+This is #22 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Design

@@ -1,0 +1,43 @@
+A great client experience starts in the first hour.
+
+I built it with Claude and one prompt. Here’s how 🧵
+
+----- next tweet -----
+
+How to make yours:
+1. Connect Gmail, Drive and Calendar
+2. Write your onboarding steps once
+3. Send the prompt below
+4. Check everything Claude set up
+5. Ask for one change: "add my contract to the folder"
+6. Next time, just say "onboard [name]"
+
+----- next tweet -----
+
+The prompt (fill in the [brackets]):
+
+I just signed a new client, [client name], for [project]. Help me onboard them using my Gmail, Google Drive and Google Calendar.
+
+Please:
+
+----- next tweet -----
+
+1. Create a Google Drive folder called "[client name] – [project]" with subfolders: Brief, Assets, Drafts, Final. Don't share it yet
+2. Find 3 one-hour kickoff slots in my calendar over the next 5 working days, between 10am and 4pm
+
+----- next tweet -----
+
+3. Draft a welcome email that thanks them, explains what happens next, offers the 3 kickoff times and says the shared folder is coming
+4. List the project milestones with suggested dates, based on [timeline, e.g. 6 weeks]
+
+----- next tweet -----
+
+Tone: warm and professional. Save the email as a draft and don't send it or any invites. Show me everything before anything goes out.
+
+----- next tweet -----
+
+No. 28 of 143 things AI can do.
+
+The full visual walkthrough is on Instagram: @aicandowhat
+
+#ClaudeAI #AI

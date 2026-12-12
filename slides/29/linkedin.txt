@@ -1,0 +1,32 @@
+Most meetings fail at the follow-up, not the meeting.
+
+Paste your notes into Claude and get a summary, owners, deadlines and a follow-up email in seconds.
+
+How to do it with Claude:
+
+1. Open Claude (+ connect Calendar). Connect Google Calendar in Claude’s settings so it knows who you’re meeting.
+2. Before: ask for a brief. Ask Claude for a one-page brief on who you’re meeting today. After: grab the transcript or your notes.
+3. After the meeting, paste your notes, then this:
+
+“Here's the transcript from my meeting with [who] about [topic]. Turn it into clear next steps.
+
+Please give me:
+1. A 5-line summary of what we decided
+2. An action list as a table: task, owner, deadline. If no deadline was said, write "not agreed"
+3. Any open questions we didn't answer
+4. A short follow-up email to [names] that confirms the decisions and actions, in a friendly, professional tone
+
+Rules: only use what's in the transcript. Don't invent decisions or deadlines. If something is unclear (like who's doing a task), flag it instead of guessing.”
+
+4. Get the recap. Summary, who does what, and an email you can send in 10 seconds.
+5. Make it yours. Try: “Make the email shorter”
+6. Send the follow-up same day. Clients remember the person who follows up first.
+
+Remix ideas:
+→ Recap lectures or classes
+→ Recap church or team meetings
+→ Recap doctor visits for your family
+
+This is #29 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Meetings

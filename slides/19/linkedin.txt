@@ -1,0 +1,34 @@
+Static reports get skimmed. Dashboards get used.
+
+AI turned a plain spreadsheet into a live dashboard my team can filter themselves.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. Export your data. Download your sales, orders or results as a spreadsheet or CSV.
+3. Tap + to attach your file, then paste this:
+
+“I've attached [our sales report / a data export]. It's hard to read as rows and rows. Build me a dashboard from it.
+
+It should:
+- Show KPI cards at the top for [e.g. total revenue, number of orders, average order value, top product]
+- Show a trend chart by month
+- Show a breakdown by [e.g. location / product / channel] as a bar chart
+- Have a table of the raw data I can sort, search and filter by date and category
+- Update every number and chart when I apply a filter
+
+Use naira (₦). Design: clean and professional, works on a laptop. Before you build, tell me what's in the data and anything that looks wrong (missing values, duplicates). Ask me anything unclear.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Compare this month to last month”
+6. Share the link with your team. One link instead of a 20-tab spreadsheet. Everyone sees the same numbers.
+
+Remix ideas:
+→ A content stats dashboard
+→ A class results dashboard
+→ A church or club attendance tracker
+Tip: remove account numbers or private details before uploading files.
+
+This is #19 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #DataViz

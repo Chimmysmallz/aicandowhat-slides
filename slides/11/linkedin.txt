@@ -1,0 +1,37 @@
+Generic fitness apps don't know your routine. One you build yourself does.
+
+AI built me a gym and meal tracker around my exact split, showing last session's numbers so I can beat them.
+
+How to do it with Claude:
+
+1. Open the Claude app or go to claude.ai and start a new chat.
+2. Write your routine down. List your gym split and the meals you eat most often.
+3. Paste this, with your exercises in the brackets:
+
+“I train [3–4] times a week and want one simple app for workouts and meals. Build me a gym and meal tracker based on my routine.
+
+My routine: [e.g. Monday legs: squats, lunges, hip thrusts. Wednesday upper body: …]
+My daily protein goal: [e.g. 100g]
+
+It should:
+- Show today's workout based on my routine
+- Let me log sets, reps and weight for each exercise
+- Show what I lifted last time next to each exercise, and mark a new personal best
+- Let me log meals with protein, and show my total for the day against my goal
+- Show a weekly chart of my workouts and protein
+- Save everything on my device
+
+Design: big tap-friendly buttons I can use between sets, works on my phone, no login. Ask me anything unclear before you build.”
+
+4. Watch it build. Claude writes the whole thing. Open the preview when it’s done.
+5. Make it yours. Try: “Add a rest timer between sets”
+6. Add it to your home screen. Open the link in your phone browser and add it to your home screen. Log every set at the gym.
+
+Remix ideas:
+→ A step-count challenge with friends
+→ A water + sleep tracker
+→ A 30-day glow-up checklist
+
+This is #11 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Fitness

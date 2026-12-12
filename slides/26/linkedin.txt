@@ -1,0 +1,33 @@
+Your calendar is your most valuable asset. Protect it.
+
+Claude can screen enquiries for budget, timeline and fit before anyone gets a meeting.
+
+How to do it with Claude:
+
+1. Open Claude + connect your apps. In Claude’s settings, connect Gmail and Google Calendar (Connectors). You only do this once.
+2. Write your must-haves. What makes someone a good client? Budget, timeline, type of work.
+3. Paste this, with your must-haves:
+
+“I get a lot of enquiries and waste time on calls with people who aren't a fit. Help me sort them using my Gmail and Google Calendar.
+
+A good fit for me is: [e.g. budget over ₦500,000, project starts within 2 months, needs branding + content]
+
+For each new enquiry in my inbox:
+- If they haven't shared budget, timeline and scope, draft a friendly reply asking for those 3 things
+- If they have and they fit, draft a calendar invite for a 30-minute call in my free slots next week, plus a 5-line brief on what they want
+- If they clearly don't fit, draft a polite reply saying it's not a match right now
+
+Rules: save everything as drafts. Don't send emails or invites. Give me a summary table: name, fit / not a fit / need more info, and why.”
+
+4. Check what Claude prepared. Qualifying questions as drafts, plus a short brief for anyone ready to book.
+5. Make it yours. Try: “Add my price range to the reply”
+6. Approve and send. Read the drafts, send them, and only take calls with people who fit.
+
+Remix ideas:
+→ Screen collab requests
+→ Screen job applicants
+→ Screen event vendors
+
+This is #26 of 143 things AI can do.
+
+#AI #ClaudeAI #Productivity #Sales
